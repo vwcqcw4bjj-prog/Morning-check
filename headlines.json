@@ -1,7 +1,187 @@
 {
-  "updated_at": "2026/12/08 07:22 JST",
-  "count": 146,
+  "updated_at": "2026/12/09 07:15 JST",
+  "count": 148,
   "headlines": [
+    {
+      "date": "2026-12-08",
+      "source": "BOJ",
+      "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
+      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "BOJ",
+      "title": "日本銀行やその役職員の関与を装った不審な連絡・勧誘・ウェブサイト・SNSアカウントなどにご注意ください",
+      "url": "http://www.boj.or.jp/about/organization/notice/index.htm"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "BOJ",
+      "title": "貸出・預金動向（11月）",
+      "url": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "WSJ",
+      "title": "株式市場の乱高下を招く「負の連鎖」と高リスク取引",
+      "url": "https://jp.wsj.com/articles/the-feedback-loops-and-risky-bets-driving-the-stock-markets-wild-swings-336982af"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "WSJ",
+      "title": "ウォーシュFRB議長、独自ビジョン浸透に苦戦　就任から半年",
+      "url": "https://jp.wsj.com/articles/six-months-in-kevin-warsh-is-struggling-to-sell-his-vision-for-the-fed-edf08775"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "WSJ",
+      "title": "テスラなしのスペースX、資金調達は自力で",
+      "url": "https://jp.wsj.com/articles/without-tesla-spacex-is-on-its-own-dime-fb64e166"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "WSJ",
+      "title": "AI長者が急増、富裕層向け運用会社が顧客争奪戦",
+      "url": "https://jp.wsj.com/articles/wealth-managers-are-racing-to-cash-in-on-the-explosion-in-ai-fortunes-edd3806c"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "WSJ",
+      "title": "サイバーセキュリティー株に潜む「脆弱性」とは",
+      "url": "https://jp.wsj.com/articles/cybersecurity-stocks-have-their-own-vulnerabilities-4e819249"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "METI",
+      "title": "第四回日ポーランド政府間協議を開催しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261208002.html"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "METI",
+      "title": "荒井経済産業審議官がカザフスタン共和国及びアゼルバイジャン共和国に出張しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261208007.html"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "METI",
+      "title": "令和8年度「火薬類保安経済産業大臣表彰」の受賞者が決定しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261208004.html"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "METI",
+      "title": "物流パートナーシップ優良事業者表彰受賞者を決定しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261208001.html"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "METI",
+      "title": "家庭系廃食用油の回収キャンペーン「FRY to BLUE」を開始します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261208003.html"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "METI",
+      "title": "「高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令」が閣議決定されました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261208005.html"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "METI",
+      "title": "2026年9月「価格交渉促進月間」の結果を公表します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261208006.html"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "日銀預金、即時決済へトークン対応　利便性で海外出遅れに危機感",
+      "url": "https://www.nikkei.com/article/DGXZQOUB04CV70U6A201C2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "ノーベル経済学賞の米大教授「AIは当面インフレ要因」　巨額投資で",
+      "url": "https://www.nikkei.com/article/DGXZQOGR07AZX0X01C26A2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "群馬銀行、収益性高い｢仕組み金融｣成長軸に　経営統合で案件大型化",
+      "url": "https://www.nikkei.com/article/DGXZQOCC247DA0U6A121C2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "静岡の全9信金が本業増益　4〜9月、融資増や金利上昇が寄与",
+      "url": "https://www.nikkei.com/article/DGXZQOCC033C30T01C26A2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "FOLIOが17日上場　甲斐真一郎社長「AIで資産形成を後押し」",
+      "url": "https://www.nikkei.com/article/DGXZQOUB25BYY0V21C26A1000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "日本でも「年金買い取り」、英生保M&Gが参入意欲　第一ライフと協業拡大",
+      "url": "https://www.nikkei.com/article/DGXZQOUB270XM0X21C26A1000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "大光銀行、M&Aバンクオブザイヤー「地域貢献大賞」初受賞",
+      "url": "https://www.nikkei.com/article/DGXZQOCC0855W0Y6A201C2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "国債のトークン化へ年度内に「行程表」を　自民党提言案、株式は27年夏",
+      "url": "https://www.nikkei.com/article/DGXZQOUB084OO0Y6A201C2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "JBIC前田会長「インドと新興支援ファンド」　5年連続で投資有望首位",
+      "url": "https://www.nikkei.com/article/DGXZQOUB0861H0Y6A201C2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "みずほ定期預金、事業承継なら金利2倍　融資増へ創業者マネー囲い込み",
+      "url": "https://www.nikkei.com/article/DGXZQOUB245RC0U6A121C2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "FOLIOホールディングス、17日上場　資産運用のシステム基盤",
+      "url": "https://www.nikkei.com/article/DGXZQOUB292340Z21C26A1000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "富国生命、顧客情報の漏洩32万人分に　不正アクセスで",
+      "url": "https://www.nikkei.com/article/DGXZQOUB086FZ0Y6A201C2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "内海暎郎氏が死去　元三菱信託銀行（現三菱UFJ信託銀行）社長",
+      "url": "https://www.nikkei.com/article/DGXZQOUD086QZ0Y6A201C2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "「AIショッピング」三菱UFJ、27年春実験へ　NTTデータなど7社で",
+      "url": "https://www.nikkei.com/article/DGXZQOUB082N60Y6A201C2000000/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nikkei",
+      "title": "ECB総裁候補デコス氏、「慎重な利上げ」を支持　議会公聴会",
+      "url": "https://www.nikkei.com/article/DGXZQOGR07BK10X01C26A2000000/"
+    },
     {
       "date": "2026-12-07",
       "source": "BOJ",
@@ -165,18 +345,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOUB284RV0Y6A021C2000000/"
     },
     {
-      "date": "2026-12-06",
-      "source": "Nikkei",
-      "title": "「量子パニック」続くビットコイン、価格は最高値の3分の1",
-      "url": "https://www.nikkei.com/article/DGXZQOCD0532P0V01C26A2000000/"
-    },
-    {
-      "date": "2026-12-06",
-      "source": "Nikkei",
-      "title": "日本総険、14日上場　葛石社長「保険仲介業の先駆者に」",
-      "url": "https://www.nikkei.com/article/DGXZQOCC272JN0X21C26A1000000/"
-    },
-    {
       "date": "2026-12-05",
       "source": "WSJ",
       "title": "米雇用統計は強弱混在、FRBはインフレ注視を維持",
@@ -187,18 +355,6 @@
       "source": "WSJ",
       "title": "米就業者数、11月は6000人減　予想外のマイナス",
       "url": "https://jp.wsj.com/articles/job-market-stalled-in-november-with-u-s-losing-6-000-jobs-4dffd193"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "Nikkei",
-      "title": "いでよ日本のスタートアップ、みずほが選んだドバイ　6000社を支援",
-      "url": "https://www.nikkei.com/article/DGXZQOGR017SB0R01C26A2000000/"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "Nikkei",
-      "title": "FRB、2027年も金融引き締め継続か　8〜9日にFOMC",
-      "url": "https://www.nikkei.com/article/DGXZQOGN01BEN0R01C26A2000000/"
     },
     {
       "date": "2026-12-04",
@@ -507,72 +663,6 @@
       "url": "https://www.ryugin.co.jp/corporate/news/101592/"
     },
     {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "世界の銀行にネット暗号解読の脅威　システム改修の前倒し迫る",
-      "url": "https://www.nikkei.com/article/DGXZQOGN04CR10U6A201C2000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "トランプ氏、FRBに利下げ要求 「誤った考え方変えねば」と批判",
-      "url": "https://www.nikkei.com/article/DGXZQOGN0503B0V01C26A2000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "MS&ADが生保合併　金融ビッグバン30年、破竹の損保系に転機",
-      "url": "https://www.nikkei.com/article/DGXZQOUB261S60W6A121C2000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "米国株23時間取引が6日開始　多彩な銘柄、国内個人投資家も熱視線",
-      "url": "https://www.nikkei.com/article/DGXZQOFL211AF0R21C26A0000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "岩井コスモ証券、米国株の夜間取引に対応　9日から",
-      "url": "https://www.nikkei.com/article/DGXZQOUF048A20U6A201C2000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "楽天証券が顧客への被害補償を検討　情報漏洩、みずほと共同調査",
-      "url": "https://www.nikkei.com/article/DGXZQOUB043850U6A201C2000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "中国銀行、高校生の地域課題解決を応援　定期と私募債の一部を寄付",
-      "url": "https://www.nikkei.com/article/DGXZQOCC043A70U6A201C2000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "東和銀行、取引先経営者の組織が交流会　パーパス経営など学ぶ",
-      "url": "https://www.nikkei.com/article/DGXZQOCC040KM0U6A201C2000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "第一ライフ、AIミュトスで病歴など個人情報防御　サイバー攻撃に先手",
-      "url": "https://www.nikkei.com/article/DGXZQOUB2525B0V21C26A1000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "SBI証券、米国株の23時間取引を延期　12月中旬にも開始",
-      "url": "https://www.nikkei.com/article/DGXZQOUB047KW0U6A201C2000000/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Nikkei",
-      "title": "日本総険、14日上場　企業向け保険仲介",
-      "url": "https://www.nikkei.com/article/DGXZQOCC307W50Q6A131C2000000/"
-    },
-    {
       "date": "2026-12-03",
       "source": "BOJ",
       "title": "日銀当座預金増減要因（12月見込み）",
@@ -757,84 +847,6 @@
       "source": "PPC",
       "title": "議事次第",
       "url": "https://www.yuseimineika.go.jp/iinkai/dai308/gijishidai.html"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "BOJ",
-      "title": "債券市場サーベイ（2026年11月調査）",
-      "url": "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "BOJ",
-      "title": "【記者会見】植田総裁（名古屋、11月30日分）",
-      "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "BOJ",
-      "title": "日・韓国間の二国間通貨スワップ契約の更新",
-      "url": "http://www.boj.or.jp/intl_finance/cooperate/coop261201a.pdf"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "BOJ",
-      "title": "日銀当座預金増減要因と金融調節（11月実績）",
-      "url": "http://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "WSJ",
-      "title": "米から中国へ「銅」大量逆流、注目の取引とは",
-      "url": "https://jp.wsj.com/articles/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-ebe126a2"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "WSJ",
-      "title": "会計業界席巻した米PEファンド、次の標的は大手法律事務所",
-      "url": "https://jp.wsj.com/articles/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-5c629391"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "WSJ",
-      "title": "米労働市場は安定、働き手はなぜ不満か",
-      "url": "https://jp.wsj.com/articles/why-a-stable-job-market-feels-so-frustrating-e9a798fb"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "WSJ",
-      "title": "米ロビンフッド、株式とETFの週末取引を1月開始へ",
-      "url": "https://jp.wsj.com/articles/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-bed8ed67"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "METI",
-      "title": "マーレジャパン株式会社に対する下請法に基づく勧告が行われました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261201001.html"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "METI",
-      "title": "クウェート国との原油に関する協力を強化します",
-      "url": "https://www.meti.go.jp/press/2026/12/20261201002.html"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "JPEA",
-      "title": "MCPキャピタル株式会社 ： 山陽精螺工業株式会社の株式譲受に関するお知らせ（PDF/373KB）PDF",
-      "url": "https://jpea.group/2026/12/01/mcp%e3%82%ad%e3%83%a3%e3%83%94%e3%82%bf%e3%83%ab%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be-%ef%bc%9a-%e5%b1%b1%e9%99%bd%e7%b2%be%e8%9e%ba%e5%b7%a5%e6%a5%ad%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e3%81%ae/"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "JPEA",
-      "title": "株式会社マーキュリア インベストメント ： 株式会社イーテック物流の株式譲渡に関するお知らせ     マーキュリア日本産業成長支援投資事業有限責任組合",
-      "url": "https://jpea.group/2026/12/01/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e3%83%9e%e3%83%bc%e3%82%ad%e3%83%a5%e3%83%aa%e3%82%a2-%e3%82%a4%e3%83%b3%e3%83%99%e3%82%b9%e3%83%88%e3%83%a1%e3%83%b3%e3%83%88-%ef%bc%9a-%e6%a0%aa%e5%bc%8f-7/"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "JPEA",
-      "title": "エンデバー・ユナイテッド株式会社 ： ティー・エス・ビー株式会社の株式取得に関するお知らせ",
-      "url": "https://jpea.group/2026/12/01/%e3%82%a8%e3%83%b3%e3%83%87%e3%83%90%e3%83%bc%e3%83%bb%e3%83%a6%e3%83%8a%e3%82%a4%e3%83%86%e3%83%83%e3%83%89%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be-%ef%bc%9a-%e3%83%86%e3%82%a3%e3%83%bc%e3%83%bb%e3%82%a8/"
     },
     {
       "date": "2026-11-30",

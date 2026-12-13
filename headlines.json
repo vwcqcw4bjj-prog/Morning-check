@@ -1,7 +1,79 @@
 {
-  "updated_at": "2026/12/11 06:37 JST",
-  "count": 142,
+  "updated_at": "2026/12/14 07:09 JST",
+  "count": 108,
   "headlines": [
+    {
+      "date": "2026-12-13",
+      "source": "WSJ",
+      "title": "割安株のリターンが成長株を圧倒、2000年以来の大差",
+      "url": "https://jp.wsj.com/articles/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-e005aabd"
+    },
+    {
+      "date": "2026-12-13",
+      "source": "Nikkei",
+      "title": "金融庁、「AI統括検査官」を全面導入へ　不正発見へ人手頼みを見直し",
+      "url": "https://www.nikkei.com/article/DGXZQOUB30AUB0Q6A131C2000000/"
+    },
+    {
+      "date": "2026-12-13",
+      "source": "Nikkei",
+      "title": "米ゴールドマンの資産運用部門トップ、代替投資「日本でも成長機会」",
+      "url": "https://www.nikkei.com/article/DGXZQOUB026WC0S6A001C2000000/"
+    },
+    {
+      "date": "2026-12-13",
+      "source": "Nikkei",
+      "title": "福島銀行の鈴木社長・森田副社長「SBI新生銀行と消費者ローン提供」",
+      "url": "https://www.nikkei.com/article/DGXZQOCC104BR0Q6A211C2000000/"
+    },
+    {
+      "date": "2026-12-13",
+      "source": "Nikkei",
+      "title": "ECB12月会合、2.75%に利上げへ　エネルギー高でインフレ上振れ警戒",
+      "url": "https://www.nikkei.com/article/DGXZQOGR1102J0R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-12",
+      "source": "WSJ",
+      "title": "過去のCEOスキャンダルが示唆するエヌビディアの行方",
+      "url": "https://jp.wsj.com/articles/what-past-ceo-scandals-say-about-nvidias-future-f44ede42"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "BOJ",
+      "title": "通貨及び金融の調節に関する報告書",
+      "url": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "BOJ",
+      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
+      "url": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "FSA",
+      "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "FSA",
+      "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
+      "url": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "FSA",
+      "title": "その他,2027年版EDINETタクソノミについて公表しました。",
+      "url": "https://www.fsa.go.jp/search/20261211.html"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "WSJ",
+      "title": "米株急落、FRBのインフレ抑制で強気相場の終焉を懸念",
+      "url": "https://jp.wsj.com/articles/wall-street-fears-market-rally-will-be-collateral-damage-in-feds-inflation-fight-1de18a65"
+    },
     {
       "date": "2026-12-11",
       "source": "WSJ",
@@ -13,6 +85,132 @@
       "source": "WSJ",
       "title": "米CPI、11月は前年比3.7％上昇　ガソリン価格下落が寄与",
       "url": "https://jp.wsj.com/articles/inflation-was-3-7-in-november-helped-by-falling-gas-prices-fe067a07"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "JVCA",
+      "title": "当協会会員サイトへの不正アクセスによる情報流出に関するお詫びとお知らせこのたび、当協会の会員向けサイト（以下「会員サイト」）が第三者による不正アクセスを受け、業務システムから情報の一部が流出したことが判明しました。会員の皆様をはじめ、関係者の皆様に多大なるご心配とご迷惑をおかけしておりますことを、深くお詫び申...",
+      "url": "https://jvca.jp/news/46780.html"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "JVCA",
+      "title": "ベンチャーキャピタリスト育成事業",
+      "url": "https://jvca.jp/news/10762.html"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "METI",
+      "title": "赤澤経済産業大臣がシェフチョビチ欧州委員会貿易・経済安全保障等担当委員とオンライン会談を行いました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261211002.html"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "METI",
+      "title": "IAEAタスクフォースにより、放出開始後7回目となるALPS処理水の海洋放出に関する安全性レビューミッションが行われました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261211001.html"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "METI",
+      "title": "早期事業再生法に基づき、指定確認調査機関を指定しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261211003.html"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "METI",
+      "title": "再生可能エネルギー特別措置法に基づき、納付金を納付しない電気事業者を公表します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261211004.html"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "米金融大手でシステム障害、年金口座が使えず　サイバー攻撃の可能性",
+      "url": "https://www.nikkei.com/article/DGXZQOGN11CW70R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "「お金つければいいわけじゃない」　マクロのプロが全国行脚でみた現場",
+      "url": "https://www.nikkei.com/article/DGXZQOCC062PC0W6A201C2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "忍び寄る「ジョブレス・グロース」　新卒の仕事、AIが摘み取る？",
+      "url": "https://www.nikkei.com/article/DGXZQOCD01C1J0R01C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "ファンディーノ、27年10月期は最終赤字12億円　資金調達サービス不振",
+      "url": "https://www.nikkei.com/article/DGXZQOUC118WG0R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "SOMPO次期社長に田尻副社長　海外M&A「事業の多角化狙い案件発掘」",
+      "url": "https://www.nikkei.com/article/DGXZQOUB111TG0R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "全銀協、12万人の情報漏洩疑いを謝罪　悪用「現時点で確認されず」",
+      "url": "https://www.nikkei.com/article/DGXZQOUB10COR0Q6A211C2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "楽天証券社長「漏洩規模大きく、会見まで時間かかった」　一問一答",
+      "url": "https://www.nikkei.com/article/DGXZQOUB114790R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "仙台銀行、顧客情報書類6520件を紛失　振込依頼書など誤廃棄の可能性",
+      "url": "https://www.nikkei.com/article/DGXZQOCC117IG0R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "楽天証券、情報漏洩で見舞金2000円　楠社長｢経営として深く反省｣",
+      "url": "https://www.nikkei.com/article/DGXZQOUB1132Y0R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "浜松いわた信金、浜松市と災害時の協力協定　職員の活動拠点に",
+      "url": "https://www.nikkei.com/article/DGXZQOCC115T60R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "滋賀大学、交通事故・渋滞の予測で特許　あいおいニッセイ同和損保と",
+      "url": "https://www.nikkei.com/article/DGXZQOUF110WL0R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "証券会社への不正アクセス、11月は前月比1.9倍　金融庁",
+      "url": "https://www.nikkei.com/article/DGXZQOUB116CW0R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "大企業製造業の景況感、AI需要で改善見込み　日銀12月短観の民間予測",
+      "url": "https://www.nikkei.com/article/DGXZQOUB104PF0Q6A211C2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "楽天証券、情報漏洩巡り午後4時に記者会見　楠社長が原因や補償説明",
+      "url": "https://www.nikkei.com/article/DGXZQOUB110GP0R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nikkei",
+      "title": "中部12信金の4〜9月、預金残高減少　自治体の高金利入札見送りも",
+      "url": "https://www.nikkei.com/article/DGXZQOFD1003R0Q6A211C2000000/"
     },
     {
       "date": "2026-12-10",
@@ -165,36 +363,6 @@
       "url": "https://www.nikkei.com/article/DGXZQOUB076VX0X01C26A2000000/"
     },
     {
-      "date": "2026-12-10",
-      "source": "Nikkei",
-      "title": "オーストラリアで相次ぎサイバー攻撃　大手銀行に被害、取引一時停止",
-      "url": "https://www.nikkei.com/article/DGXZQOGM1031G0Q6A211C2000000/"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Nikkei",
-      "title": "デジタルユーロ発行へEU大筋合意　日米欧で初、ドル覇権へ対抗",
-      "url": "https://www.nikkei.com/article/DGXZQOGR1605S0W6A111C2000000/"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Nikkei",
-      "title": "FRB利上げ「27年さらに2〜3回」　議長は主要中銀との協調示唆",
-      "url": "https://www.nikkei.com/article/DGXZQOGN1001J0Q6A211C2000000/"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Nikkei",
-      "title": "11月の企業物価指数7.7%上昇　電力・ガス補助金の終了で上振れ",
-      "url": "https://www.nikkei.com/article/DGXZQOUB095KA0Z01C26A2000000/"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Nikkei",
-      "title": "「黒船」ナスダックに対抗、米欧マネー狙う韓国　東証も時間延長議論へ",
-      "url": "https://www.nikkei.com/article/DGXZQOUB061LV0W6A201C2000000/"
-    },
-    {
       "date": "2026-12-09",
       "source": "BOJ",
       "title": "マネーストック（11月）",
@@ -259,90 +427,6 @@
       "source": "中小機構",
       "title": "中小機構出資ファンド投資先「NOTA（株）」が東京証券取引所グロース市場に上場しました",
       "url": "https://www.smrj.go.jp/sme/funding/fund/news/index.html"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "トランプ氏、側近通じメールでFRBに利下げ要求　決定後も｢下げるべき｣",
-      "url": "https://www.nikkei.com/article/DGXZQOGN09CTU0Z01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "FRB、2会合ぶり0.25%利上げ　インフレ抑止へ27年も2〜3回見通し",
-      "url": "https://www.nikkei.com/article/DGXZQOGN07BLM0X01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "いちごアセット社長「国内SaaS、普及余地は大きい」",
-      "url": "https://www.nikkei.com/article/DGXZQOUC079M90X01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "東アジア超富裕層の資産、日本で本格運用　投資残高1.6兆円のPACM",
-      "url": "https://www.nikkei.com/article/DGXZQOCB038BO0T01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "東証が取引時間の延長を検討へ　米23時間化に対抗、夕方・早朝視野",
-      "url": "https://www.nikkei.com/article/DGXZQOUB092G90Z01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "国際送金網、トークン化で安く・速く　日米欧と中国が陣取り合戦",
-      "url": "https://www.nikkei.com/article/DGXZQOUB060JZ0W6A201C2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "米アポロ、社長報酬の過半を株価連動に　株価8割高が条件",
-      "url": "https://www.nikkei.com/article/DGXZQOGN09CLY0Z01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "日銀の独立性とETF保有",
-      "url": "https://www.nikkei.com/article/DGXZQOUB050H80V01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "カナダ中銀、2会合連続利上げ　インフレ長期化を懸念",
-      "url": "https://www.nikkei.com/article/DGXZQOGN0909Y0Z01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "京都銀行、美術作品の購入200点超　京都市立芸術大の若手支援制度で",
-      "url": "https://www.nikkei.com/article/DGXZQOUF097W40Z01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "あいちFG、商業施設のイベントスペースに出展　休日の家族層を開拓",
-      "url": "https://www.nikkei.com/article/DGXZQOFD097GN0Z01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "上田信用金庫、105周年記念の定期預金　5年もの1.75%",
-      "url": "https://www.nikkei.com/article/DGXZQOCC097ER0Z01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "赤プリ跡地のビル、大和証券系ファンドが買収発表　総額3000億円",
-      "url": "https://www.nikkei.com/article/DGXZQOUB097C00Z01C26A2000000/"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Nikkei",
-      "title": "あおぞら銀、外部資金でM&A融資拡大　大見社長「地銀や保険から調達」",
-      "url": "https://www.nikkei.com/article/DGXZQOUB028T40S6A201C2000000/"
     },
     {
       "date": "2026-12-08",
@@ -508,24 +592,6 @@
     },
     {
       "date": "2026-12-07",
-      "source": "FSA",
-      "title": "「株式市場構造の在り方に関する有識者会議」（第１回）議事要旨について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/gijiyoushi/261113.html"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "FSA",
-      "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/bis/20261207/20261207.html"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "FSA",
-      "title": "採用,職員を募集しています。（金融機関のシステムリスクに関する企画業務等に従事する職員）",
-      "url": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-15/ginnsyou-15.html"
-    },
-    {
-      "date": "2026-12-07",
       "source": "WSJ",
       "title": "ビットコイン守り固めに支持派が奔走、AI攻撃の懸念高まる",
       "url": "https://jp.wsj.com/articles/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-68952118"
@@ -541,276 +607,6 @@
       "source": "WSJ",
       "title": "超大型IPO、過剰な株式供給に要警戒",
       "url": "https://jp.wsj.com/articles/blockbuster-ipos-threaten-to-flood-the-market-with-stock-e9ad8a1b"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "WSJ",
-      "title": "米雇用統計は強弱混在、FRBはインフレ注視を維持",
-      "url": "https://jp.wsj.com/articles/a-puzzling-jobs-report-keeps-the-fed-focused-on-inflation-2ef89898"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "WSJ",
-      "title": "米就業者数、11月は6000人減　予想外のマイナス",
-      "url": "https://jp.wsj.com/articles/job-market-stalled-in-november-with-u-s-losing-6-000-jobs-4dffd193"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "WSJ",
-      "title": "暗号資産はAIに飲み込まれるのか",
-      "url": "https://jp.wsj.com/articles/ai-is-threatening-to-swallow-the-crypto-trade-4d26413e"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "PPC",
-      "title": "会見のポイント",
-      "url": "https://www.yuseimineika.go.jp/iinkai/dai307/kaiken_point307.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "PPC",
-      "title": "配布資料",
-      "url": "https://www.yuseimineika.go.jp/iinkai/dai307/gijishidai.html"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "JPEA",
-      "title": "アイ・シグマ・キャピタル株式会社 ： アイ・シグマ事業支援ファンド4号：株式会社アールデックとの資本業務提携について",
-      "url": "https://jpea.group/2026/12/04/%e3%82%a2%e3%82%a4%e3%83%bb%e3%82%b7%e3%82%b0%e3%83%9e%e3%83%bb%e3%82%ad%e3%83%a3%e3%83%94%e3%82%bf%e3%83%ab%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be-%ef%bc%9a-%e3%82%a2%e3%82%a4%e3%83%bb%e3%82%b7-8/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "JPEA",
-      "title": "アイ・シグマ・キャピタル株式会社 ： アイ・シグマ事業支援ファンド3号：昭光通商株式会社の株式譲渡契約締結に関するお知らせ",
-      "url": "https://jpea.group/2026/12/04/%e3%82%a2%e3%82%a4%e3%83%bb%e3%82%b7%e3%82%b0%e3%83%9e%e3%83%bb%e3%82%ad%e3%83%a3%e3%83%94%e3%82%bf%e3%83%ab%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be-%ef%bc%9a-%e3%82%a2%e3%82%a4%e3%83%bb%e3%82%b7-9/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[北海道銀行] 新型ATMおよび「PayB」税公金収納サービスの導入について",
-      "url": "https://www.hokkaidobank.co.jp/business/news/uploads/3a89b08304421f623eaf98c1842918a1_2.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[岩手銀行] 「いわぎん脱炭素応援ローン」の実行について（キタノトーヨー住器有限会社）",
-      "url": "https://www.iwatebank.co.jp/assets/pdf/20261204_decarbonization.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[七十七銀行] 「＜七十七＞『選べる華やぎグルメ』資産運用特別キャンペーン」の実施について",
-      "url": "https://www.77bank.co.jp/pdf/newsrelease/2026/26120401_cp.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[七十七銀行] 「＜七十七＞冬の定期預金金利アップキャンペーン」の実施について",
-      "url": "https://www.77bank.co.jp/pdf/newsrelease/2026/26120402_cp.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[東邦銀行] 「新春資産運用セミナー」開催について",
-      "url": "https://www.tohobank.co.jp/cms_source/data/newsrelease/files/20261204-1.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[東邦銀行] とうほう通信（2026年９月期）の発行について",
-      "url": "https://www.tohobank.co.jp/cms_source/data/newsrelease/files/20261204_1.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[東邦銀行] 株式会社日本格付研究所（ＪＣＲ）による当行の格付について",
-      "url": "https://www.tohobank.co.jp/cms_source/data/newsrelease/files/20261204-2.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[常陽銀行] 日立市における高校生のための「キャリア形成支援フォーラム」の開催について",
-      "url": "https://pdf.irpocket.com/C8333/xoA3/Bj3y/a4Ob/D9pk.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[常陽銀行] 茨城県立水戸特別支援学校における「バリアフリー・アート・コラボレーション」への協賛について",
-      "url": "https://pdf.irpocket.com/C8333/xoA3/Bj3y/a4Ob/T9Wh.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[足利銀行] 『あしぎん新入社員セミナー』の開催について",
-      "url": "https://xml.irpocket.com/C0060/2026/abk176.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[横浜銀行] 産学連携イベント「第3回 かながわ発 技術シーズ発表会」の開催について",
-      "url": "https://ssl4.eir-parts.net/doc/7186/ir_material33/292565/00.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[山梨中央銀行] サイボウズ株式会社との「はじめての方向けkintone操作体験セミナー」の共催について",
-      "url": "https://www.yamanashibank.co.jp/assets/files/k20261204_k.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[八十二長野銀行] 「八十二サステナビリティ1号ファンド」の投資実行について",
-      "url": "https://bank.82group.jp/file.jsp?id=release/2026/pdf/news20261204.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[八十二長野銀行] サステナビリティ・リンク・ローンの契約締結について",
-      "url": "https://bank.82group.jp/file.jsp?id=release/2026/pdf/news20261204a.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[北陸銀行] ギャルリ・ミレーでのミュージアムコンサート「星の夜のクリスマス」開催について",
-      "url": "https://www.hokugin.co.jp/info/files/pdf/261204a.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[北陸銀行] 新型ATMの導入について 〜「PayB」税公金収納サービスおよび商品案内機能の追加について〜",
-      "url": "https://www.hokugin.co.jp/info/files/pdf/261204b.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[北國銀行] 「こども口座開設キャンペーン」の開催について",
-      "url": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261204.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[福井銀行] 「FUKUI DX FAIR 3rd 〜タッチ・ザ・デジタル〜」開催について",
-      "url": "https://www.fukuibank.co.jp/info/2026/fukuidx_fair20261204.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[静岡銀行] 金融経済教育教材「桃鉄投資クエスト」の活用が全国11行に拡大〜静岡銀行で累計約5,000名が参加し、楽しみながら学ぶ機会を全国へ〜",
-      "url": "https://www.shizuokabank.co.jp/news/20261204_L40/261204_NR1.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[スルガ銀行] 株式配当金領収証の窓口でのお取扱終了について",
-      "url": "https://www.surugabank.co.jp/surugabank/kojin/topics/261204.html"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[清水銀行] 「休日相談窓口」のご案内について",
-      "url": "https://www.shimizubank.co.jp/article_source/data/news/files/20261204.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[百五銀行] 高田短期大学 キャリア育成学科 オフィスワークコース学生向け「県内企業研究セミナー」の開催について",
-      "url": "https://www.hyakugo.co.jp/news/pdf/20261204_01.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[京都銀行] ２０２６｢美術研究支援制度｣購入作品決定！",
-      "url": "https://www.kyotobank.co.jp/news/2026/1204_01.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[南都銀行] 学校法人奈良大学と「『遺贈による寄附制度』に関する協定」および「遺言代用信託を活用した寄附制度に関する協定」を締結",
-      "url": "https://www.nantobank.co.jp/news/pdf/news2612041.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[紀陽銀行] 「2026年9月期 決算説明会動画」を掲載しました",
-      "url": "https://www.kiyobank.co.jp/investors/ir/ir_info/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[但馬銀行] 「Ｗｅｂ口座開設サービス」の一時休止のお知らせ",
-      "url": "https://www.tajimabank.co.jp/news/release/news_release_20261204_2.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[但馬銀行] 「Ｗｅｂ口座開設サービス利用規定」の改定について",
-      "url": "https://www.tajimabank.co.jp/news/release/news_release_20261204_3.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[但馬銀行] 非対面でのお手続きにおける本人確認方法の変更について",
-      "url": "https://www.tajimabank.co.jp/news/release/news_release_20261204.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[鳥取銀行] 地方銀行フードセレクション2026における未使用試食品の寄付について〜むすびえ・麒麟のまち地域食堂ネットワークを通じた子ども食堂支援〜",
-      "url": "https://www.tottoribank.co.jp/torigin/news/2026/2026-12-04.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[山陰合同銀行] 本店ビル特別ライトアップの実施〜映画「VIVANT」バージョン〜",
-      "url": "https://www.gogin.co.jp/newsrelease/common/attachmentfile/attachmentfile-file-5073.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[広島銀行] 広島銀行とメットライフ生命による共同社会貢献プログラム第39期寄付金の贈呈について",
-      "url": "https://www.hirogin.co.jp/ir/news/paper/news261204.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[阿波銀行] 西大阪支店の店舗建替えに伴う仮店舗への移転について",
-      "url": "https://www.awabank.co.jp/kojin/news/2026/news20261204a/"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[百十四銀行] 創業150周年記念サイトを開設！",
-      "url": "https://www.114bank.co.jp/newsrelease/2026/pdf/news_20261204_1.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[百十四銀行] 新光電装株式会社様に対する『114ポジティブ・インパクト・ファイナンス』第1回モニタリングの実施について",
-      "url": "https://www.114bank.co.jp/newsrelease/2026/pdf/news_20261204_2.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[伊予銀行] 久万高原町でドローンを活用して物流実装検討事業を実施しました！",
-      "url": "https://www.iyobank.co.jp/press-release/2026/__icsFiles/afieldfile/2026/12/04/26-184.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[北九州銀行] 北九州銀行若松支店の仮店舗への移転について",
-      "url": "https://www.kitakyushubank.co.jp/portal/news/assets_news/news_20261204_1.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[大分銀行] 大銀広告サービス（新サービス）の提供開始について",
-      "url": "https://www.oitabank.co.jp/news/article/news/2026/pdf/20261204_001.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "第一地銀",
-      "title": "[琉球銀行] 10周年を迎える「OKINAWA Startup Program」本年度採択スタートアップ9社の決定について〜2027年3月12日、那覇文化芸術劇場なはーとにてDemo Dayを開催〜",
-      "url": "https://www.ryugin.co.jp/corporate/news/101592/"
     },
     {
       "date": "2026-11-30",

@@ -1,7 +1,223 @@
 {
-  "updated_at": "2026/12/15 07:06 JST",
-  "count": 154,
+  "updated_at": "2026/12/16 07:22 JST",
+  "count": 153,
   "headlines": [
+    {
+      "date": "2026-12-16",
+      "source": "WSJ",
+      "title": "米オラクル、AIを巡る危うい綱渡り",
+      "url": "https://jp.wsj.com/articles/oracle-sits-on-an-ai-knife-edge-330d9456"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "BOJ",
+      "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
+      "url": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "BOJ",
+      "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」の公表について",
+      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "BOJ",
+      "title": "短観（12月）＜調査全容＞",
+      "url": "http://www.boj.or.jp/statistics/tk/tankan12b.htm"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "FSA",
+      "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "FSA",
+      "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
+      "url": "https://www.fsa.go.jp/news/r8/hoken/20261215/20261215.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "FSA",
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」報告について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "FSA",
+      "title": "金融審議会「保険制度ワーキング・グループ」報告について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215-2.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "FSA",
+      "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/bis/20261215/20261215.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "FSA",
+      "title": "国際関係,金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/fsf/20261215/20261215.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "FSA",
+      "title": "地域銀行の令和８年９月期決算の概要について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215/20261215.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "FSA",
+      "title": "主要行等の令和８年９月期決算の概要について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215-1/20261215.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "FSA",
+      "title": "令和８年犯収法改正に係る規則（案）に対するパブリックコメントの実施について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261215/20261215.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "WSJ",
+      "title": "バンス氏が求める従業員への株式付与拡大、賛否が分かれる理由",
+      "url": "https://jp.wsj.com/articles/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-28457af1"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "WSJ",
+      "title": "高級品ネット通販の難題を解いた1社",
+      "url": "https://jp.wsj.com/articles/one-company-has-cracked-the-code-to-selling-luxury-online-bf340fd4"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "METI",
+      "title": "令和8年度産業標準化事業表彰 内閣総理大臣表彰・経済産業大臣表彰 表彰式を行いました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261215008.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "METI",
+      "title": "赤澤経済産業大臣がジョージアのパプアシヴィリ議会議長と会談を行いました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261215004.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "METI",
+      "title": "赤澤経済産業大臣がフリース=マスン駐日デンマーク王国大使と会談を行いました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261215005.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "METI",
+      "title": "髙木経済産業副大臣が在日米国商工会議所（ACCJ）から表敬を受けました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261215007.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "METI",
+      "title": "外国為替令及び輸出貿易管理令の一部を改正する政令が閣議決定されました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261215003.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "METI",
+      "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261215006.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "METI",
+      "title": "工業用水道事業法施行令の一部を改正する政令が閣議決定されました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261215002.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "METI",
+      "title": "計量法施行令の一部を改正する政令が閣議決定されました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261215001.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "中小機構",
+      "title": "中小機構出資ファンド投資先「スマートニュース（株）」が東京証券取引所グロース市場に上場しました",
+      "url": "https://www.smrj.go.jp/sme/funding/fund/news/index.html"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "信託・証券、職域アプリで資産形成支援　三井住友信託は大和ハウスに",
+      "url": "https://www.nikkei.com/article/DGXZQOUB09BFO0Z01C26A2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "群馬銀行の非金利業務利益、5年で6割増　預金不足や金利ピーク見据え",
+      "url": "https://www.nikkei.com/article/DGXZQOCC0425R0U6A201C2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "保険代理店業務をAIで効率化、FwCが2億円調達　事業承継も検討",
+      "url": "https://www.nikkei.com/article/DGXZQOUC151BU0V11C26A2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "CCIグループ傘下とワンストップビジネスセンター、BPOで提携へ",
+      "url": "https://www.nikkei.com/article/DGXZQOCC143M60U6A211C2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "ステート・ストリート、UBSと米国事業で合弁検討　FT報道",
+      "url": "https://www.nikkei.com/article/DGXZQOGN15BO80V11C26A2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "いよぎんHD・愛媛銀行、ブランド生かし経営効率化　統合で最終合意",
+      "url": "https://www.nikkei.com/article/DGXZQOCC1578Y0V11C26A2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "知財・無形資産の投資方針、有価証券報告書に明記　金融審で検討",
+      "url": "https://www.nikkei.com/article/DGXZQOUB148PE0U6A211C2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "サイバー攻撃対策「AI活用を」　金融の官民連携会議が指針",
+      "url": "https://www.nikkei.com/article/DGXZQOUB154260V11C26A2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "野村や英シュローダー、海外向け日本株ファンド　米欧より株高で関心",
+      "url": "https://www.nikkei.com/article/DGXZQOUB19CLJ0Z11C26A1000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "住友生命、AWSと保険・健康サービス開発検討　「人手介さず販売も」",
+      "url": "https://www.nikkei.com/article/DGXZQOUB142FJ0U6A211C2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "西日本シティ銀行、明治安田生命と地方創生で連携　次世代育成を推進",
+      "url": "https://www.nikkei.com/article/DGXZQOJC147JG0U6A211C2000000/"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nikkei",
+      "title": "京都信用金庫、本店に寄付型自販機　犯罪や交通事故の被害者らを支援",
+      "url": "https://www.nikkei.com/article/DGXZQOUF153FD0V11C26A2000000/"
+    },
     {
       "date": "2026-12-14",
       "source": "BOJ",
@@ -19,6 +235,24 @@
       "source": "BOJ",
       "title": "短観（12月）＜概要、要旨＞",
       "url": "http://www.boj.or.jp/statistics/tk/tankan12a.htm"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "FSA",
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）の開催について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/singi/20261221.html"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "FSA",
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第７回）議事録について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/gijiroku/20261118.html"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "FSA",
+      "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261214/20261214.html"
     },
     {
       "date": "2026-12-14",
@@ -41,7 +275,7 @@
     {
       "date": "2026-12-14",
       "source": "Nikkei",
-      "title": "インドネシアで民間銀行再編　三菱UFJ銀は傘下行統合、総合力高める",
+      "title": "インドネシアで民間銀行再編、三菱UFJは傘下行統合　資産や業務拡大",
       "url": "https://www.nikkei.com/article/DGXZQOGM089MN0Y6A001C2000000/"
     },
     {
@@ -141,30 +375,6 @@
       "url": "https://jp.wsj.com/articles/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-e005aabd"
     },
     {
-      "date": "2026-12-13",
-      "source": "Nikkei",
-      "title": "金融庁、「AI統括検査官」を全面導入へ　不正発見へ人手頼みを見直し",
-      "url": "https://www.nikkei.com/article/DGXZQOUB30AUB0Q6A131C2000000/"
-    },
-    {
-      "date": "2026-12-13",
-      "source": "Nikkei",
-      "title": "米ゴールドマンの資産運用部門トップ、代替投資「日本でも成長機会」",
-      "url": "https://www.nikkei.com/article/DGXZQOUB026WC0S6A001C2000000/"
-    },
-    {
-      "date": "2026-12-13",
-      "source": "Nikkei",
-      "title": "福島銀行の鈴木社長・森田副社長「SBI新生銀行と消費者ローン提供」",
-      "url": "https://www.nikkei.com/article/DGXZQOCC104BR0Q6A211C2000000/"
-    },
-    {
-      "date": "2026-12-13",
-      "source": "Nikkei",
-      "title": "ECB12月会合、2.75%に利上げへ　エネルギー高でインフレ上振れ警戒",
-      "url": "https://www.nikkei.com/article/DGXZQOGR1102J0R11C26A2000000/"
-    },
-    {
       "date": "2026-12-12",
       "source": "WSJ",
       "title": "過去のCEOスキャンダルが示唆するエヌビディアの行方",
@@ -193,18 +403,6 @@
       "source": "FSA",
       "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "FSA",
-      "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
-      "url": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "FSA",
-      "title": "その他,2027年版EDINETタクソノミについて公表しました。",
-      "url": "https://www.fsa.go.jp/search/20261211.html"
     },
     {
       "date": "2026-12-11",
@@ -567,54 +765,6 @@
       "url": "https://www.kagin.co.jp/kojin/newsrelease/20261211_133_2.html"
     },
     {
-      "date": "2026-12-11",
-      "source": "Nikkei",
-      "title": "米金融大手でシステム障害、年金口座が使えず　サイバー攻撃の可能性",
-      "url": "https://www.nikkei.com/article/DGXZQOGN11CW70R11C26A2000000/"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Nikkei",
-      "title": "「お金つければいいわけじゃない」　マクロのプロが全国行脚でみた現場",
-      "url": "https://www.nikkei.com/article/DGXZQOCC062PC0W6A201C2000000/"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Nikkei",
-      "title": "忍び寄る「ジョブレス・グロース」　新卒の仕事、AIが摘み取る？",
-      "url": "https://www.nikkei.com/article/DGXZQOCD01C1J0R01C26A2000000/"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Nikkei",
-      "title": "ファンディーノ、27年10月期は最終赤字12億円　資金調達サービス不振",
-      "url": "https://www.nikkei.com/article/DGXZQOUC118WG0R11C26A2000000/"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Nikkei",
-      "title": "SOMPO次期社長に田尻副社長　海外M&A「事業の多角化狙い案件発掘」",
-      "url": "https://www.nikkei.com/article/DGXZQOUB111TG0R11C26A2000000/"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Nikkei",
-      "title": "全銀協、12万人の情報漏洩疑いを謝罪　悪用「現時点で確認されず」",
-      "url": "https://www.nikkei.com/article/DGXZQOUB10COR0Q6A211C2000000/"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Nikkei",
-      "title": "楽天証券社長「漏洩規模大きく、会見まで時間かかった」　一問一答",
-      "url": "https://www.nikkei.com/article/DGXZQOUB114790R11C26A2000000/"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Nikkei",
-      "title": "仙台銀行、顧客情報書類6520件を紛失　振込依頼書など誤廃棄の可能性",
-      "url": "https://www.nikkei.com/article/DGXZQOCC117IG0R11C26A2000000/"
-    },
-    {
       "date": "2026-12-10",
       "source": "BOJ",
       "title": "フェイルの発生状況（11月）",
@@ -631,48 +781,6 @@
       "source": "BOJ",
       "title": "企業物価指数（11月）",
       "url": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "FSA",
-      "title": "企業会計審議会総会　議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "FSA",
-      "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "FSA",
-      "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "FSA",
-      "title": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "FSA",
-      "title": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "FSA",
-      "title": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "FSA",
-      "title": "その他,北朝鮮人権侵害問題啓発週間（12月10日～12月16日）について公表しました。",
-      "url": "https://www.fsa.go.jp/common/20251204.html"
     },
     {
       "date": "2026-12-10",
@@ -769,120 +877,6 @@
       "source": "中小機構",
       "title": "中小機構出資ファンド投資先「NOTA（株）」が東京証券取引所グロース市場に上場しました",
       "url": "https://www.smrj.go.jp/sme/funding/fund/news/index.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "BOJ",
-      "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
-      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "BOJ",
-      "title": "日本銀行やその役職員の関与を装った不審な連絡・勧誘・ウェブサイト・SNSアカウントなどにご注意ください",
-      "url": "http://www.boj.or.jp/about/organization/notice/index.htm"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "BOJ",
-      "title": "貸出・預金動向（11月）",
-      "url": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "FSA",
-      "title": "金融審議会「保険制度ワーキング・グループ」（第３回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "FSA",
-      "title": "国際関係,バーゼル銀行監督委員会によるプレス・リリースについて公表しました。",
-      "url": "https://www.fsa.go.jp/inter/bis/20261208/20261208.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "FSA",
-      "title": "その他,「海外における再保険キャプティブ制度に関する調査」報告書について公表しました。",
-      "url": "https://www.fsa.go.jp/common/about/research/20261208/20261208.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "WSJ",
-      "title": "株式市場の乱高下を招く「負の連鎖」と高リスク取引",
-      "url": "https://jp.wsj.com/articles/the-feedback-loops-and-risky-bets-driving-the-stock-markets-wild-swings-336982af"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "WSJ",
-      "title": "ウォーシュFRB議長、独自ビジョン浸透に苦戦　就任から半年",
-      "url": "https://jp.wsj.com/articles/six-months-in-kevin-warsh-is-struggling-to-sell-his-vision-for-the-fed-edf08775"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "WSJ",
-      "title": "テスラなしのスペースX、資金調達は自力で",
-      "url": "https://jp.wsj.com/articles/without-tesla-spacex-is-on-its-own-dime-fb64e166"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "WSJ",
-      "title": "AI長者が急増、富裕層向け運用会社が顧客争奪戦",
-      "url": "https://jp.wsj.com/articles/wealth-managers-are-racing-to-cash-in-on-the-explosion-in-ai-fortunes-edd3806c"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "WSJ",
-      "title": "サイバーセキュリティー株に潜む「脆弱性」とは",
-      "url": "https://jp.wsj.com/articles/cybersecurity-stocks-have-their-own-vulnerabilities-4e819249"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "METI",
-      "title": "第四回日ポーランド政府間協議を開催しました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261208002.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "METI",
-      "title": "荒井経済産業審議官がカザフスタン共和国及びアゼルバイジャン共和国に出張しました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261208007.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "METI",
-      "title": "令和8年度「火薬類保安経済産業大臣表彰」の受賞者が決定しました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261208004.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "METI",
-      "title": "物流パートナーシップ優良事業者表彰受賞者を決定しました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261208001.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "METI",
-      "title": "家庭系廃食用油の回収キャンペーン「FRY to BLUE」を開始します",
-      "url": "https://www.meti.go.jp/press/2026/12/20261208003.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "METI",
-      "title": "「高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令」が閣議決定されました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261208005.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "METI",
-      "title": "2026年9月「価格交渉促進月間」の結果を公表します",
-      "url": "https://www.meti.go.jp/press/2026/12/20261208006.html"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "JPEA",
-      "title": "社外役員の探し方－企業価値向上のために｜OnBoard株式会社　代表取締役CEO　越 直美 様",
-      "url": "https://jpea.group/2026/12/08/20261208/"
     },
     {
       "date": "2026-11-30",

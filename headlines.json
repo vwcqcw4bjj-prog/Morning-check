@@ -1,12 +1,150 @@
 {
-  "updated_at": "2026/12/16 07:22 JST",
-  "count": 153,
+  "updated_at": "2026/12/17 07:21 JST",
+  "count": 149,
   "headlines": [
+    {
+      "date": "2026-12-17",
+      "source": "WSJ",
+      "title": "ドル、AIブームを追い風に強気相場へ",
+      "url": "https://jp.wsj.com/articles/the-dollar-is-on-an-ai-fueled-bull-run-8e5f2995"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "BOJ",
+      "title": "業態別の日銀当座預金残高（11月）",
+      "url": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "BOJ",
+      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "url": "http://www.boj.or.jp/about/release_2026/rel261216a.htm"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "BOJ",
+      "title": "本店見学案内担当者の募集について",
+      "url": "http://www.boj.or.jp/about/recruit/rec261216a.htm"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "WSJ",
+      "title": "2027年は「チップ担保債」の年に",
+      "url": "https://jp.wsj.com/articles/2027-will-be-the-year-of-the-chip-backed-bond-110b0f93"
+    },
     {
       "date": "2026-12-16",
       "source": "WSJ",
       "title": "米オラクル、AIを巡る危うい綱渡り",
       "url": "https://jp.wsj.com/articles/oracle-sits-on-an-ai-knife-edge-330d9456"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "METI",
+      "title": "髙木経済産業副大臣がG7貿易大臣会合（オンライン）に出席しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261216001.html"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "PPC",
+      "title": "議事次第",
+      "url": "https://www.yuseimineika.go.jp/iinkai/dai309/gijishidai.html"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "アルゼンチンGDP、2四半期連続のマイナス成長　景気後退局面入り",
+      "url": "https://www.nikkei.com/article/DGXZQOGN16CS70W6A211C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "佐賀銀行、森林信託で融資創出検討　九州でインパクト投融資の機運",
+      "url": "https://www.nikkei.com/article/DGXZQOJC308ED0Q6A131C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "27年も利上げ継続、いつまで続くか　18日の日銀総裁会見ここに注目",
+      "url": "https://www.nikkei.com/article/DGXZQOUB11CEW0R11C26A2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "「住所もバレた、本当に怖い」　楽天証券が見逃したデータ管理の穴",
+      "url": "https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "四国地銀の預金伸び率、トモニHD2行が増加　地域貢献型など工夫",
+      "url": "https://www.nikkei.com/article/DGXZQOCC131GN0T11C26A2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "北洋銀行が支援の奨学金制度、岩田地崎建設が協賛",
+      "url": "https://www.nikkei.com/article/DGXZQOFC169U50W6A211C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "りそな、マンション管理会社のサービスで情報漏洩か　不正アクセスで",
+      "url": "https://www.nikkei.com/article/DGXZQOUB168ZL0W6A211C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "地銀協会長に千葉銀行の米本努頭取、27年6月就任へ",
+      "url": "https://www.nikkei.com/article/DGXZQOUB164OJ0W6A211C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "オリックス、企業年金拡大へ地銀や税理士法人と連携　まず千葉銀行と",
+      "url": "https://www.nikkei.com/article/DGXZQOUB0421T0U6A201C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "半導体の対米3兆円投資、BofAとJPモルガンが融資へ",
+      "url": "https://www.nikkei.com/article/DGXZQOUB207930Q6A021C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "サステナ開示、内容検証の責任者に3年の実務経験　人材確保が課題に",
+      "url": "https://www.nikkei.com/article/DGXZQOUB031W70T01C26A2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "AmazonでVポイント払い可能に　三井住友カードと協業",
+      "url": "https://www.nikkei.com/article/DGXZQOUB121SK0S6A211C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "大韓航空の広島―ソウル便、新規就航で経済効果46億円　政投銀が試算",
+      "url": "https://www.nikkei.com/article/DGXZQOCC164R30W6A211C2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "JR西日本と関西みらい銀行、30駅に口座開設拠点　行員常駐し客開拓",
+      "url": "https://www.nikkei.com/article/DGXZQOUF155IM0V11C26A2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "日本製紙･農林中金･DBJ、林業活性化へ連携　持続的な事業モデル構築",
+      "url": "https://www.nikkei.com/article/DGXZQOUC155O10V11C26A2000000/"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nikkei",
+      "title": "碧海信金が食品小売りの「専門学校」に　商談スキル指南に経営改善も",
+      "url": "https://www.nikkei.com/article/DGXZQOFD126UZ0S6A111C2000000/"
     },
     {
       "date": "2026-12-15",
@@ -271,102 +409,6 @@
       "source": "Nikkei",
       "title": "第四北越銀行の店舗集約による空き建屋、地域の産業振興拠点に",
       "url": "https://www.nikkei.com/article/DGXZQOCC04B2Y0U6A201C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "インドネシアで民間銀行再編、三菱UFJは傘下行統合　資産や業務拡大",
-      "url": "https://www.nikkei.com/article/DGXZQOGM089MN0Y6A001C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "北国銀行、なぜ複数クラウドの勘定系システム採用？　障害復旧30分",
-      "url": "https://www.nikkei.com/article/DGXZQOCC015P70R01C26A2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "地銀が社債市場でマネー争奪、融資需要強く発行7倍　地方投資家に照準",
-      "url": "https://www.nikkei.com/article/DGXZQOUB013540R01C26A2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "ユーロ新紙幣デザイン、「川と鳥」に決定　ベートーベンら落選",
-      "url": "https://www.nikkei.com/article/DGXZQOGR14AFM0U6A211C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "中南米通貨が下落、対ドルで最大1割安　米利上げで金利差縮小",
-      "url": "https://www.nikkei.com/article/DGXZQOGN10D0Y0Q6A211C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "みずほ木原社長「今後3〜4年でROE16%へ」　米銀大手並み水準目指す",
-      "url": "https://www.nikkei.com/article/DGXZQOUB11B3X0R11C26A2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "損保協、損保社員や保険販売員の個人情報が2万件漏洩",
-      "url": "https://www.nikkei.com/article/DGXZQOUB146PU0U6A211C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "金融庁、タマホームに報告徴求命令　保険金の不正請求巡り",
-      "url": "https://www.nikkei.com/article/DGXZQOUB1488Y0U6A211C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "九州・沖縄の12月景況感3期ぶり改善、熊本地震から回復　日銀短観",
-      "url": "https://www.nikkei.com/article/DGXZQOJC309JI0Q6A131C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "住友生命がインフルエンザ保険、関西電力の利用者向け　月50円から",
-      "url": "https://www.nikkei.com/article/DGXZQOUF146150U6A211C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "政投銀、JCRファーマの医薬品開発に投資　最終治験に最大35億円",
-      "url": "https://www.nikkei.com/article/DGXZQOUB144AL0U6A211C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "大阪取引所、堂島米市場跡地のモニュメントすす払い　市場活性化願う",
-      "url": "https://www.nikkei.com/article/DGXZQOUF1424T0U6A211C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "三菱HCキャピタル、政投銀と病院・介護向けファンド設立　270億円",
-      "url": "https://www.nikkei.com/article/DGXZQOUB02B5X0S6A201C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "みずほ系保険代理店の共立、米保険仲介大手と27年に合弁会社",
-      "url": "https://www.nikkei.com/article/DGXZQOUB140J90U6A211C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "企業の設備投資意欲、利上げ加速でも崩れず　日銀短観で上方修正",
-      "url": "https://www.nikkei.com/article/DGXZQOUB140BP0U6A211C2000000/"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Nikkei",
-      "title": "大企業製造業の景況感、7期連続改善で35年ぶり水準　日銀12月短観",
-      "url": "https://www.nikkei.com/article/DGXZQOUB093GP0Z01C26A2000000/"
     },
     {
       "date": "2026-12-13",
@@ -805,72 +847,6 @@
       "source": "METI",
       "title": "［都市ガス］神奈川県内で一酸化炭素中毒事故（軽症1名）が発生しました",
       "url": "https://www.meti.go.jp/press/2026/12/20261210001.html"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "BOJ",
-      "title": "マネーストック（11月）",
-      "url": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "WSJ",
-      "title": "トランプ氏、FRB理事らにメールで利下げ要求",
-      "url": "https://jp.wsj.com/articles/trump-pressed-fed-to-lower-rates-in-email-to-board-402f3f99"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "WSJ",
-      "title": "AI銘柄の米株押し下げ圧力、見かけ以上に深刻",
-      "url": "https://jp.wsj.com/articles/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-461f7514"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "WSJ",
-      "title": "バフェット氏の富豪寄付モデルに試練　資産格差の拡大で",
-      "url": "https://jp.wsj.com/articles/buffett-set-the-model-for-billionaire-giving-a-growing-wealth-gap-is-testing-it-5aaceafd"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "WSJ",
-      "title": "FRBは利上げへ、焦点は今後の追加引き上げ幅",
-      "url": "https://jp.wsj.com/articles/the-fed-is-set-to-raise-rates-the-bigger-question-is-by-how-much-more-020bf51a"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "WSJ",
-      "title": "バフェット氏の投資で見る「米ブランドの盛衰」",
-      "url": "https://jp.wsj.com/articles/buffetts-investments-traced-the-rise-and-fall-of-american-brands-72482824"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "METI",
-      "title": "赤澤経済産業大臣がG7重要鉱物閣僚会合（オンライン）に出席しました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261209004.html"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "METI",
-      "title": "AX銘柄、AXセレクションを創設し、調査項目を公表します",
-      "url": "https://www.meti.go.jp/press/2026/12/20261209003.html"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "METI",
-      "title": "髙木経済産業副大臣がインド共和国のシャルマ アッサム州首相による表敬を受けました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261209002.html"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "METI",
-      "title": "東京電力福島第一原子力発電所の廃炉・汚染水・処理水対策において顕著な功績をあげた作業チームに対して感謝状を授与します",
-      "url": "https://www.meti.go.jp/press/2026/12/20261209001.html"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "JPEA",
-      "title": "アント・キャピタル・パートナーズ株式会社 ： 日東エルマテリアル株式会社の株式取得について 【アント・ソリューション・パートナーズ㈱】",
-      "url": "https://jpea.group/2026/12/09/%e3%82%a2%e3%83%b3%e3%83%88%e3%83%bb%e3%82%ad%e3%83%a3%e3%83%94%e3%82%bf%e3%83%ab%e3%83%bb%e3%83%91%e3%83%bc%e3%83%88%e3%83%8a%e3%83%bc%e3%82%ba%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be-%ef%bc%9a-%e6%97%a5/"
     },
     {
       "date": "2026-12-09",

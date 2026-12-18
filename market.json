@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 07:23 JST",
+  "updated_at": "2026/12/18 01:14 JST",
   "market": [
     {
       "name": "TOPIX",
@@ -16,51 +16,58 @@
       "m1": -0.51
     },
     {
+      "name": "S&P500",
+      "value": 7196.6,
+      "d1": 3.19,
+      "w1": 2.13,
+      "m1": -2.02
+    },
+    {
       "name": "TOPIX Banks ETF",
-      "value": null,
-      "d1": null,
-      "w1": null,
-      "m1": null
+      "value": 625.6,
+      "d1": 0.92,
+      "w1": -7.13,
+      "m1": -7.22
     },
     {
       "name": "Japan Post",
-      "value": null,
-      "d1": null,
-      "w1": null,
-      "m1": null
+      "value": 2186.0,
+      "d1": 1.91,
+      "w1": -6.0,
+      "m1": -9.56
     },
     {
       "name": "JP Bank",
-      "value": null,
-      "d1": null,
-      "w1": null,
-      "m1": null
+      "value": 2759.0,
+      "d1": 1.47,
+      "w1": -6.44,
+      "m1": -9.63
     },
     {
       "name": "JGB2Y",
-      "value": 1.822,
-      "d1": 0.0,
+      "value": 1.865,
+      "d1": 2.36,
       "w1": null,
       "m1": null
     },
     {
       "name": "JGB5Y",
-      "value": 2.056,
-      "d1": 0.0,
+      "value": 2.141,
+      "d1": 4.13,
       "w1": null,
       "m1": null
     },
     {
       "name": "JGB10Y",
-      "value": 2.614,
-      "d1": 0.0,
+      "value": 2.701,
+      "d1": 3.33,
       "w1": null,
       "m1": null
     },
     {
       "name": "JGB20Y",
-      "value": 3.514,
-      "d1": 0.0,
+      "value": 3.593,
+      "d1": 2.25,
       "w1": null,
       "m1": null
     }

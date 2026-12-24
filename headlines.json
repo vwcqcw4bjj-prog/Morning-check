@@ -1,7 +1,277 @@
 {
-  "updated_at": "2026/12/24 07:35 JST",
-  "count": 110,
+  "updated_at": "2026/12/25 08:22 JST",
+  "count": 123,
   "headlines": [
+    {
+      "date": "2026-12-25",
+      "source": "WSJ",
+      "title": "米株式市場、大型IPO相次ぐも上場企業数の減少止まらず",
+      "url": "https://jp.wsj.com/articles/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-187b10cf"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "BOJ",
+      "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
+      "url": "http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "BOJ",
+      "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224a1.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "BOJ",
+      "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224a.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "BOJ",
+      "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224b.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "BOJ",
+      "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
+      "url": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "BOJ",
+      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
+      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "BOJ",
+      "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "BOJ",
+      "title": "企業向けサービス価格指数（11月）",
+      "url": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "FSA",
+      "title": "国際関係,証券監督者国際機構（IOSCO）による「耐量子計算機暗号への移行に関する声明」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/ios/20261224/20261224.html"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "FSA",
+      "title": "その他,無登録で金融商品取引業を行う者の名称等について更新しました。",
+      "url": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "FSA",
+      "title": "令和６年能登半島地震関連情報に関する特設ページを更新しました。（令和８年12月24日 10時00分時点）",
+      "url": "https://www.fsa.go.jp/ordinary/earthquake202401/press.html"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "METI",
+      "title": "「経済安全保障経営ガイドライン」及び「技術流出対策ガイダンス」を改訂しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261224003.html"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "METI",
+      "title": "「健康経営を経営・人材戦略につなげる実践の手引き－企業価値創造に向けて－」を策定しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261224004.html"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "METI",
+      "title": "「省エネコミュニケーション・ランキング制度」の評価結果を発表します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261224001.html"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "PPC",
+      "title": "会見のポイント",
+      "url": "https://www.yuseimineika.go.jp/iinkai/dai309/kaiken_point309.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "JPEA",
+      "title": "IVCA Conclave 2027のご案内",
+      "url": "https://jpea.group/2026/12/24/ivca-conclave-2027%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "JPEA",
+      "title": "第12回（2025年度） JPEAアウォード",
+      "url": "https://jpea.group/2026/12/24/%e7%ac%ac12%e5%9b%9e2025%e5%b9%b4%e5%ba%a6-jpea%e3%82%a2%e3%82%a6%e3%82%a9%e3%83%bc%e3%83%89/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "JPEA",
+      "title": "2025年度 JPEAアウォード 受賞案件インタビュー「エントリー賞」",
+      "url": "https://jpea.group/2026/12/24/2025%e5%b9%b4%e5%ba%a6-jpea%e3%82%a2%e3%82%a6%e3%82%a9%e3%83%bc%e3%83%89-%e5%8f%97%e8%b3%9e%e6%a1%88%e4%bb%b6%e3%82%a4%e3%83%b3%e3%82%bf%e3%83%93%e3%83%a5%e3%83%bc%e3%80%8c%e3%82%a8%e3%83%b3%e3%83%88/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "JPEA",
+      "title": "2025年度 JPEAアウォード 受賞案件インタビュー「エグジット賞」",
+      "url": "https://jpea.group/2026/12/24/2025%e5%b9%b4%e5%ba%a6-jpea%e3%82%a2%e3%82%a6%e3%82%a9%e3%83%bc%e3%83%89-%e5%8f%97%e8%b3%9e%e6%a1%88%e4%bb%b6%e3%82%a4%e3%83%b3%e3%82%bf%e3%83%93%e3%83%a5%e3%83%bc%e3%80%8c%e3%82%a8%e3%82%b0%e3%82%b8/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "JPEA",
+      "title": "2025年度 JPEAアウォード 受賞案件インタビュー「ESG賞」",
+      "url": "https://jpea.group/2026/12/24/2025%e5%b9%b4%e5%ba%a6-jpea%e3%82%a2%e3%82%a6%e3%82%a9%e3%83%bc%e3%83%89-%e5%8f%97%e8%b3%9e%e6%a1%88%e4%bb%b6%e3%82%a4%e3%83%b3%e3%82%bf%e3%83%93%e3%83%a5%e3%83%bc%e3%80%8cesg%e8%b3%9e%e3%80%8d/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "中小機構",
+      "title": "中小企業成長支援ファンド「PROSPER 日本企業成長支援ファンド第二号投資事業有限責任組合」に出資を行う組合契約を締結",
+      "url": "https://www.smrj.go.jp/sme/funding/fund/news/fbrion0000001zma-att/hhka2000000032ys.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "米国M&A取引額、過去11年で最高　27年は民主党リスク",
+      "url": "https://www.nikkei.com/article/DGXZQOGN150240V11C26A2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "令和のもてなし婚インフレ、20代で800万円も　式開くなら「妥協せず」",
+      "url": "https://www.nikkei.com/article/DGXZQOUB27ARJ0X21C26A1000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "26年の米銀破綻7行、9年ぶり高水準　金利上昇で不動産融資劣化",
+      "url": "https://www.nikkei.com/article/DGXZQOGN03CZP0T01C26A2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "金融市場から防衛分野にマネー供給へ　政府、新安保3文書で呼び水に",
+      "url": "https://www.nikkei.com/article/DGXZQOUA216V80R21C26A2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "北国銀行のネットバンキング、1月中旬まで夜間休止　攻撃対応難しく",
+      "url": "https://www.nikkei.com/article/DGXZQOCC248000U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "日銀は止まれるか、逃げ水の利上げ天井　FRB追随で浮かぶ2.25%",
+      "url": "https://www.nikkei.com/article/DGXZQOUB217B10R21C26A2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "銀行グループの業務範囲拡大、有識者会議で検討　金融庁",
+      "url": "https://www.nikkei.com/article/DGXZQOUB249UW0U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "楽天証券、古いスマホOSでのアプリ提供終了　SBIも検討",
+      "url": "https://www.nikkei.com/article/DGXZQOUB2495Q0U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "｢よっちゃんイカ｣のメーカー、商工中金グループが買収　事業承継支援",
+      "url": "https://www.nikkei.com/article/DGXZQOCC245000U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "群馬の金融強化へ初会合、前橋財務事務所・群馬銀など　先進事例学ぶ",
+      "url": "https://www.nikkei.com/article/DGXZQOCC2412J0U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "第一ライフ、専門職の初任給45万円に　デジタル人材確保へ3割増",
+      "url": "https://www.nikkei.com/article/DGXZQOUB242SH0U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "岡山7信用金庫が内定者交流会　信金中金主催、不安和らげ入庫円滑に",
+      "url": "https://www.nikkei.com/article/DGXZQOCC2163B0R21C26A2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "明治安田生命、全職員約5万人で6%以上賃上げ　契約者には増配も",
+      "url": "https://www.nikkei.com/article/DGXZQOUB246BP0U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "八十二長野銀行など、地域版スーパーアプリを提供　27年から",
+      "url": "https://www.nikkei.com/article/DGXZQOCC242H90U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "「防災対策、長期的に大きな効果」　熊本地震受け政投銀が提言",
+      "url": "https://www.nikkei.com/article/DGXZQOJC233YU0T21C26A2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "日本生命朝日社長「米年金の開発手法生かす」　金利上昇で投信に対抗",
+      "url": "https://www.nikkei.com/article/DGXZQOUB083S00Y6A201C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "みずほ証券、米株の国内販売を拡大　増資や売り出しも検討",
+      "url": "https://www.nikkei.com/article/DGXZQOUB229F10S6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "松井証券、単元未満株の取り扱い開始へ　ネット大手全社対応",
+      "url": "https://www.nikkei.com/article/DGXZQOUB243810U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "植田和男日銀総裁、AI動向「利上げペース検討の重要な点検ポイント」",
+      "url": "https://www.nikkei.com/article/DGXZQOUB243UF0U6A221C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "沖縄海邦銀行、マネロン対策に沖縄電力の契約情報　本人確認に活用",
+      "url": "https://www.nikkei.com/article/DGXZQOJC232XJ0T21C26A2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "東北20信金でコア業務純益が増加　4〜9月、金利上昇が追い風に",
+      "url": "https://www.nikkei.com/article/DGXZQOCC30AUO0Q6A131C2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "ゆうちょ銀行、信用金庫に3万台のATM網開放　平日日中の手数料無料",
+      "url": "https://www.nikkei.com/article/DGXZQOUB2339N0T21C26A2000000/"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Nikkei",
+      "title": "11月の企業向けサービス価格、3.7%上昇　外航船舶輸送が高止まり",
+      "url": "https://www.nikkei.com/article/DGXZQOUB235D20T21C26A2000000/"
+    },
     {
       "date": "2026-12-23",
       "source": "BOJ",
@@ -89,12 +359,6 @@
     {
       "date": "2026-12-23",
       "source": "Nikkei",
-      "title": "ゆうちょ銀行、信用金庫に3万台のATM網開放　平日日中の手数料無料",
-      "url": "https://www.nikkei.com/article/DGXZQOUB2339N0T21C26A2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
       "title": "かんぽ生命、大和アセットに1000億円追加出資へ　運用業買収の原資",
       "url": "https://www.nikkei.com/article/DGXZQOUB232O30T21C26A2000000/"
     },
@@ -121,84 +385,6 @@
       "source": "Nikkei",
       "title": "七十七銀行、元支店長を懲戒解雇　融資先から「謝礼金」1285万円",
       "url": "https://www.nikkei.com/article/DGXZQOCC236PR0T21C26A2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "京都信用金庫、個人情報1万件超が漏洩　外部システムに不正アクセス",
-      "url": "https://www.nikkei.com/article/DGXZQOUF2374C0T21C26A2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "サイバー攻撃対策に48億円、金融庁予算案　AIでシステム点検へ",
-      "url": "https://www.nikkei.com/article/DGXZQOUB231ZS0T21C26A2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "東京センチュリー、米電力会社に300億円投資",
-      "url": "https://www.nikkei.com/article/DGXZQOUB18CLL0Y6A211C2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "肥後銀行次期頭取の高本芳郎氏「地域に必要な銀行へ全身全霊」",
-      "url": "https://www.nikkei.com/article/DGXZQOJC232E30T21C26A2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "SBI新生銀行、融資連携の地銀4倍強の62行に　6000億円目標",
-      "url": "https://www.nikkei.com/article/DGXZQOUB163DW0W6A211C2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "第四北越FG・群馬銀行が臨時総会、経営統合承認　27年4月新会社",
-      "url": "https://www.nikkei.com/article/DGXZQOCC224JB0S6A221C2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "肥後銀行頭取に高本副頭取、9年ぶり交代　笠原氏は九州FG経営に軸足",
-      "url": "https://www.nikkei.com/article/DGXZQOJC233ET0T21C26A2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "みずほ、国内最大級3兆円ファンド　買収資金提供で企業再編後押し",
-      "url": "https://www.nikkei.com/article/DGXZQOUB2338X0T21C26A2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "みなと銀行が事務職50人を営業職に　AIで業務圧縮、29年3月期までに",
-      "url": "https://www.nikkei.com/article/DGXZQOUF175BS0X11C26A2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "宮崎銀行と宮崎太陽銀行、短プラ0.25%上げ　普通預金金利0.1%上げ",
-      "url": "https://www.nikkei.com/article/DGXZQOJC227U80S6A221C2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "日銀「政策金利を早く中立水準に」　10月議事要旨",
-      "url": "https://www.nikkei.com/article/DGXZQOUB22BFZ0S6A221C2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "邦銀の海外投融資、5兆9900億ドルで過去最高　海外投信に流入",
-      "url": "https://www.nikkei.com/article/DGXZQOUB2231L0S6A221C2000000/"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Nikkei",
-      "title": "福岡銀行は金利2.3%、西日本シティ銀行は子供向け3%　預金争奪激化",
-      "url": "https://www.nikkei.com/article/DGXZQOJC1074Y0Q6A211C2000000/"
     },
     {
       "date": "2026-12-22",
@@ -297,60 +483,6 @@
       "url": "https://www.meti.go.jp/press/2026/12/20261222001.html"
     },
     {
-      "date": "2026-12-22",
-      "source": "Nikkei",
-      "title": "SOMPO・田尻克至次期社長、「人と違う」はいいこと",
-      "url": "https://www.nikkei.com/article/DGXZQOUB131W50T11C26A2000000/"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Nikkei",
-      "title": "企業年金、国の行動規範受け入れ2割満たず　あずさ調査",
-      "url": "https://www.nikkei.com/article/DGXZQOUB1824P0Y6A211C2000000/"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Nikkei",
-      "title": "福岡銀行、古いOSのアプリで資金移動の利用停止　不正送金防ぐ",
-      "url": "https://www.nikkei.com/article/DGXZQOJC228TN0S6A221C2000000/"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Nikkei",
-      "title": "東北財務局、荘内銀行と北都銀行に合併認可書交付　フィデア銀行に",
-      "url": "https://www.nikkei.com/article/DGXZQOCC228AR0S6A221C2000000/"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Nikkei",
-      "title": "福岡証券取引所、27年2月に初のIRエキスポ　上場企業が投資家にPR",
-      "url": "https://www.nikkei.com/article/DGXZQOJC222VR0S6A221C2000000/"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Nikkei",
-      "title": "金融取、暗号資産デリバティブを検討　日鉄ソリュなどと3社合意",
-      "url": "https://www.nikkei.com/article/DGXZQOUB218W70R21C26A2000000/"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Nikkei",
-      "title": "三菱UFJとみずほ銀行、古いiOSのスマホ取引制限　不正リスクに対応",
-      "url": "https://www.nikkei.com/article/DGXZQOUB2270V0S6A221C2000000/"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Nikkei",
-      "title": "阿波銀行、大阪の森興産と業務提携　外国人材紹介・定着支援で",
-      "url": "https://www.nikkei.com/article/DGXZQOCC2265D0S6A221C2000000/"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Nikkei",
-      "title": "リース、ファンド事業に軸足　三井住友信託系はマーキュリアに出資",
-      "url": "https://www.nikkei.com/article/DGXZQOUB18D450Y6A211C2000000/"
-    },
-    {
       "date": "2026-12-21",
       "source": "BOJ",
       "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
@@ -418,18 +550,6 @@
     },
     {
       "date": "2026-12-21",
-      "source": "FSA",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月８日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261208-1.html"
-    },
-    {
-      "date": "2026-12-21",
-      "source": "FSA",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月11日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261211-1.html"
-    },
-    {
-      "date": "2026-12-21",
       "source": "METI",
       "title": "髙木経済産業副大臣がブルネイ・ダルサラーム国のワン・ハドフィ駐日特命全権大使と会談を行いました",
       "url": "https://www.meti.go.jp/press/2026/12/20261221003.html"
@@ -475,12 +595,6 @@
       "source": "BOJ",
       "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
       "url": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm"
-    },
-    {
-      "date": "2026-12-18",
-      "source": "FSA",
-      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/shiryou/20261221.html"
     },
     {
       "date": "2026-12-18",
@@ -571,42 +685,6 @@
       "source": "中小機構",
       "title": "中小機構出資ファンド投資先「（株）コネクティ」が東京証券取引所グロース市場に上場しました",
       "url": "https://www.smrj.go.jp/sme/funding/fund/news/index.html"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "BOJ",
-      "title": "実質輸出入の動向",
-      "url": "http://www.boj.or.jp/research/research_data/reri/index.htm"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "BOJ",
-      "title": "資金循環統計（速報）（2026年第3四半期）",
-      "url": "http://www.boj.or.jp/statistics/sj/sj.htm"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "WSJ",
-      "title": "ドル、AIブームを追い風に強気相場へ",
-      "url": "https://jp.wsj.com/articles/the-dollar-is-on-an-ai-fueled-bull-run-8e5f2995"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "METI",
-      "title": "髙木経済産業副大臣がウルグアイ東方共和国のスカシ外務次官と会談を行いました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261217002.html"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "METI",
-      "title": "赤澤経済産業大臣がインドネシア共和国のバフリル下流化・エネルギー担当調整大臣兼エネルギー・鉱物資源大臣と会談を行いました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261217003.html"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "METI",
-      "title": "海洋再エネ整備法に基づく促進区域の指定に向けた有望区域等の整理及びグリーンイノベーション基金（大水深等の過酷環境下に対応するための実証事業）の候補区域について",
-      "url": "https://www.meti.go.jp/press/2026/12/20261217001.html"
     },
     {
       "date": "2026-12-17",

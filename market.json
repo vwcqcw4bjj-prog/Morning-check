@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/27 01:12 JST",
+  "updated_at": "2026/12/28 01:57 JST",
   "market": [
     {
       "name": "TOPIX",
@@ -25,21 +25,21 @@
     {
       "name": "TOPIX Banks ETF",
       "value": 646.5,
-      "d1": -0.9,
+      "d1": 0.0,
       "w1": 1.48,
       "m1": -4.12
     },
     {
       "name": "Japan Post",
       "value": 2253.0,
-      "d1": -0.38,
+      "d1": 0.0,
       "w1": 2.41,
       "m1": -6.79
     },
     {
       "name": "JP Bank",
       "value": 2808.0,
-      "d1": -0.83,
+      "d1": 0.0,
       "w1": 1.5,
       "m1": -8.02
     },
@@ -52,21 +52,21 @@
     },
     {
       "name": "JGB5Y",
-      "value": 2.169,
+      "value": 2.164,
       "d1": 0.0,
       "w1": null,
       "m1": null
     },
     {
       "name": "JGB10Y",
-      "value": 2.774,
+      "value": 2.765,
       "d1": 0.0,
       "w1": null,
       "m1": null
     },
     {
       "name": "JGB20Y",
-      "value": 3.69,
+      "value": 3.695,
       "d1": 0.0,
       "w1": null,
       "m1": null
